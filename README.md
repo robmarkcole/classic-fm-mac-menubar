@@ -19,7 +19,21 @@ Requires macOS 13 or later and Apple’s Command Line Tools or Xcode. The script
 open "build/Classic FM.app"
 ```
 
-For a permanent installation, copy **Classic FM.app** and **Toggle Classic FM.app** from `build/` into Applications and open Classic FM once to register its shortcut. A normal launch starts with playback stopped.
+For a permanent installation, we recommend `/Applications` so Classic FM appears alongside your other apps in Finder.
+
+1. Quit the test copy from the **FM ▾** menu.
+2. In Finder, press **⇧⌘A** to open `/Applications`. Copy **Classic FM.app** from `build/` into that folder. If you use Stream Deck, copy **Toggle Classic FM.app** there too.
+3. Open **Classic FM.app** from `/Applications` once to register its shortcut.
+
+## Open Classic FM at login
+
+To have the controls appear automatically when you log in after a restart, set up a [macOS login item](https://support.apple.com/guide/mac-help/mh15189/mac) once for your account.
+
+1. Open **System Settings → General → Login Items & Extensions** (called **Login Items** on older versions of macOS).
+2. Under **Open at Login**, click **+**, select `/Applications/Classic FM.app` and click **Add**. Leave **Toggle Classic FM.app** out of the list because it can start playback.
+3. The next time you log in, look for **▶ FM ▾** in the menu bar. The radio stays silent until you press **▶**.
+
+If Classic FM is running but the controls are missing, open **System Settings → Menu Bar** if available. Turn on **Classic FM** under **Allow in the Menu Bar**.
 
 ## Stream Deck
 
